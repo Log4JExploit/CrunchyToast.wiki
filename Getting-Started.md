@@ -80,7 +80,7 @@ You can also add parameters to your handling method
 by using the `@HttpArg` Annotation:
 
 ```
-@HttpEndpoint(uri = "whoami")
+@HttpEndpoint(uri = "/whoami")
 public String whatIsMyIP(
    @HttpArg(type = HttpArg.Type.CLIENT) Client client
 ) {
