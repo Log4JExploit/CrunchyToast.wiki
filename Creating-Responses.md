@@ -8,7 +8,7 @@ Let's say you want to use a different Response Code
 in specific cases. Then you can no longer just  
 return your data.
 
-In the next step, let provide an example.
+In the next step, let's provide an example.
 
 # Example
 
